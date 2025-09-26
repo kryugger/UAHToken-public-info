@@ -1,0 +1,27 @@
+🧾 About / Description  
+**UAH DAO is a humanitarian-focused decentralized organization powered by the UAH Token and governed via TimelockController on Polygon.**  
+Our architecture is built for transparency, reproducibility, and ethical governance. All contracts are verified and publicly accessible. The UAH Token supports minting, role-based access control, and Uniswap integration. Governance actions are scheduled and executed through a Timelock, ensuring secure and auditable decision-making.
+
+---
+
+## 🎯 Purpose  
+- Enable transparent funding and resource allocation  
+- Empower token holders to participate in DAO governance  
+- Resist commercial exploitation through open infrastructure  
+- Provide a reproducible model for humanitarian DAOs
+
+---
+
+## 🧱 Architecture  
+- **UAH Token**: ERC20 with `mint`, `burn`, `grantRole`, `AccessControl`  
+- **TimelockController**: On-chain governance with delay and role management  
+- **Uniswap Router**: Token swap integration via `approve`, `exactInput`, `multicall`  
+- **Verified Contracts**: Available on PolygonScan and Sourcify
+
+---
+
+## 🧑‍🤝‍🧑 Member Capabilities  
+- Vote on proposals using UAH token balance  
+- Submit governance proposals (off-chain via Snapshot)  
+- Participate in role-based execution via Timelock  
+- Interact with DAO contracts through public dApp or Contracts UI
